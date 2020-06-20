@@ -14,4 +14,4 @@ Quadros:
 
 Nome: A Primavera
 
-Galeria Uffizi, Florença
+Localização: Galeria Uffizi, Florença
